@@ -1,0 +1,19 @@
+stages:     
+  - deploy
+
+deploy-job:     
+  stage: deploy
+  tags:
+    - test2
+  variables:
+    CONTAINER_NAME: "warehouse"
+  script:
+    - ls
+    - pwd
+    - docker-compose build
+    - docker-compose down
+    - docker-compose up -d --remove-orphans
+  environment:
+    name: $CI_COMMIT_BRANCH
+  only:
+    - main

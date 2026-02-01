@@ -1,0 +1,5 @@
+telebot==0.0.5
+psycopg2-binary==2.9.9
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib

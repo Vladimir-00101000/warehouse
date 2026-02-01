@@ -1,0 +1,16 @@
+{
+  "SECRET_KEY": "6549242586:AAHw-u8oycClqsh4tVGYEHfra0XWVrzQ7dw",
+  "LIST_OF_MENU_BUTTON_CODES": ["catalog_prod", "cr_prod", "cu_prod", "up_prod", "del_prod", "up_go", "up_GT"],
+  "LIST_OF_INFORMATION_CHANGE_BUTTON_CODES": ["up_count", "down_count", "update_count", "update_name"],
+  "ORDER_CHAT_ID": -1002083789726,
+  "SAMPLE_RANGE_NAME": "Заказы по регионам",
+  "SAMPLE_RANGE_NAME_WAREHOUSE": "Склад",
+  "SAMPLE_SPREADSHEET_ID": "1pJ0BjMn7QRAIZ7WY4gY9Oe7G6d7YXEQuFmuFrCTPCDk",
+  "SAMPLE_RANGE_NAME_CDEK": "Заказы по регионам CDEK",
+  "SAMPLE_SPREADSHEET_ID_CDEK": "1W6foLsgVr_OmzLHqha22nL8nq3mBO-YaelwwvB8cyUM",
+  "POSTGRES_USER": "frunz",
+  "POSTGRES_PASSWORD": "micha_96",
+  "POSTGRES_DB": "warehouse_db",
+  "POSTGRES_HOST": "postgres_db_container",
+  "POSTGRES_PORT": "5432"
+}

@@ -1,0 +1,31 @@
+version: "3"
+services:
+    postgres_db:
+        image: postgres:14.8-alpine3.18
+        container_name: postgres_db_container
+        environment:
+          POSTGRES_DB: "warehouse_db"
+          POSTGRES_USER: "frunz"
+          POSTGRES_PASSWORD: "micha_96"
+        volumes:
+          - /root/postgres/init:/docker-entrypoint-initdb.d
+          - /root/postgres/data:/var/lib/postgresql/data
+        ports:
+          - 5432:5432
+        restart: on-failure
+        networks:
+          - warehouse_net
+    telebot:
+        build: telebot/
+        container_name: telebot_container
+        command: python3 ./main.py
+        ports:
+          - 1234:1234
+        depends_on:
+          - postgres_db
+        restart: on-failure
+        networks:
+          - warehouse_net
+networks:
+    warehouse_net:
+        driver: bridge
